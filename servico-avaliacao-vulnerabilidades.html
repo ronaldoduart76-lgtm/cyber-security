@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avaliação de Vulnerabilidades — CyberShield</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"></span>
+      <span class="brand-name">CyberShield</span>
+      <span class="brand-sub">SEGURANÇA OFENSIVA</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="catalogo.html">Catálogo de Serviços</a></li>
+      <li><a href="index.html#sobre">Sobre</a></li>
+      <li><a href="index.html#contato" class="nav-cta">Solicitar diagnóstico</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="svc-hero">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="index.html">Início</a> / <a href="catalogo.html">Catálogo</a> / Avaliação de Vulnerabilidades</p>
+    <h1>Avaliação de Vulnerabilidades</h1>
+    <p class="dek">Identificação automatizada e manual de falhas em hosts, aplicações e serviços expostos à internet, classificadas por criticidade e priorizadas para correção — indicada como rotina periódica entre ciclos de Pentest completos.</p>
+    <div class="meta-row">
+      <div class="item"><span class="k">CÓDIGO</span>AV-VULN</div>
+      <div class="item"><span class="k">TIPO</span>Varredura + análise manual</div>
+      <div class="item"><span class="k">VALOR ESTIMADO</span>R$ 8.000 – R$ 25.000</div>
+      <div class="item"><span class="k">FATOR DE PREÇO</span>Quantidade de hosts e serviços expostos</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="detail-layout">
+
+      <div>
+        <div class="detail-block">
+          <h2>Objetivo do serviço</h2>
+          <p>Mapear e classificar vulnerabilidades técnicas em servidores, redes, aplicações e serviços expostos, antes que elas se tornem vetores de ataque. Diferente do Pentest, o foco está na cobertura ampla — identificar o máximo de falhas conhecidas — e não na exploração aprofundada de um cenário específico.</p>
+          <p>É especialmente útil antes do lançamento de novos sistemas, após mudanças significativas na infraestrutura ou durante auditorias periódicas de conformidade.</p>
+          <ul>
+            <li>Ter visibilidade contínua sobre o nível de exposição dos ativos digitais.</li>
+            <li>Priorizar correções com base em criticidade (CVSS) e não apenas em volume de alertas.</li>
+            <li>Reduzir falsos positivos por meio de triagem manual dos achados automatizados.</li>
+            <li>Gerar histórico de evolução da postura de segurança ao longo do tempo.</li>
+          </ul>
+        </div>
+
+        <div class="detail-block">
+          <h2>Como o serviço é executado</h2>
+          <ol class="steps">
+            <li class="step">
+              <h4>Definição do escopo</h4>
+              <p>Levantamento dos hosts, domínios, APIs e serviços que farão parte da varredura, com janela de execução acordada com o cliente.</p>
+            </li>
+            <li class="step">
+              <h4>Varredura automatizada</h4>
+              <p>Execução do Nessus sobre os ativos definidos, identificando portas abertas, serviços desatualizados e vulnerabilidades conhecidas.</p>
+            </li>
+            <li class="step">
+              <h4>Triagem e análise manual</h4>
+              <p>Revisão manual dos alertas com Burp Suite para descartar falsos positivos e confirmar a exploração real das falhas mais relevantes.</p>
+            </li>
+            <li class="step">
+              <h4>Classificação de criticidade</h4>
+              <p>Cada vulnerabilidade confirmada é classificada por padrão CVSS (crítica, alta, média ou baixa) e associada a um sistema ou ativo específico.</p>
+            </li>
+            <li class="step">
+              <h4>Entrega do relatório</h4>
+              <p>Relatório técnico com evidências e recomendações de correção, priorizado por criticidade e esforço estimado de remediação.</p>
+            </li>
+            <li class="step">
+              <h4>Reteste (opcional)</h4>
+              <p>Nova varredura direcionada aos itens corrigidos, para confirmar que as vulnerabilidades identificadas foram efetivamente mitigadas.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="detail-block">
+          <h2>Níveis de serviço</h2>
+          <table class="sla-table">
+            <thead><tr><th>Compromisso</th><th>Meta</th></tr></thead>
+            <tbody>
+              <tr><td>Filtragem de falsos positivos no relatório final</td><td>100% dos itens revisados manualmente</td></tr>
+              <tr><td>Entrega do relatório técnico</td><td>Até 5 dias úteis após a varredura</td></tr>
+              <tr><td>Suporte a dúvidas de correção</td><td>Até 4 horas em chamados urgentes</td></tr>
+              <tr><td>Disponibilidade das ferramentas de varredura</td><td>≥ 99,5%</td></tr>
+            </tbody>
+          </table>
+          <div class="legend">
+            <span><span class="dot critical"></span>Crítica</span>
+            <span><span class="dot high"></span>Alta</span>
+            <span><span class="dot medium"></span>Média</span>
+            <span><span class="dot low"></span>Baixa</span>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div class="side-box">
+          <h3>RESUMO</h3>
+          <div class="side-fact"><span class="k">Cobertura</span><span class="v">Hosts, apps e APIs</span></div>
+          <div class="side-fact"><span class="k">Cobrança</span><span class="v">Por projeto ou retainer mensal</span></div>
+          <div class="side-fact"><span class="k">Reteste</span><span class="v">20% do valor do projeto</span></div>
+          <div class="side-fact"><span class="k">Ferramentas</span><span class="v">Nessus, Burp Suite</span></div>
+          <a href="index.html#contato" class="btn btn-primary">Solicitar este serviço</a>
+        </div>
+        <div class="side-box contact-box">
+          <h3>PONTO DE CONTATO</h3>
+          <div class="side-fact"><span class="k">Responsável</span><span class="v">Gestor de Projeto CyberShield</span></div>
+          <div class="side-fact"><span class="k">Canal</span><span class="v">Portal seguro de comunicação</span></div>
+          <div class="side-fact"><span class="k">Recomendado para</span><span class="v">Ciclos periódicos entre Pentests</span></div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>CYBERSHIELD</h4>
+        <p style="max-width:38ch; color:#9CA7AC;">Consultoria em segurança ofensiva especializada em Pentest, Red Team, avaliação de vulnerabilidades e segurança em aplicações web e ambientes cloud.</p>
+      </div>
+      <div>
+        <h4>SERVIÇOS</h4>
+        <ul>
+          <li><a href="servico-pentest-corporativo.html">Pentest Corporativo</a></li>
+          <li><a href="servico-avaliacao-vulnerabilidades.html">Avaliação de Vulnerabilidades</a></li>
+          <li><a href="catalogo.html">Catálogo completo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>EMPRESA</h4>
+        <ul>
+          <li><a href="index.html#sobre">Sobre</a></li>
+          <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CyberShield Consultoria em Segurança Ofensiva — empresa fictícia, protótipo acadêmico.</span>
+      <span>Protótipo — Desenho de Serviço, ITIL v3</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
